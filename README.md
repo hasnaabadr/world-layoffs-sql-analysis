@@ -22,7 +22,7 @@ The project covers data preparation, data quality checks, and exploratory analys
 - Converted date values into the DATE data type.
 - Removed records with missing layoff information.
 
-[View Data Cleaning SQL Script](sql/01_data_cleaning.sql)
+[View Data Cleaning SQL Script](01_data_cleaning.sql)
 
 ### 2. Exploratory Data Analysis (EDA)
 
@@ -35,7 +35,7 @@ Explored the cleaned dataset to investigate:
 - Monthly layoffs and cumulative rolling totals.
 - Top 5 companies with the highest layoffs each year.
 
-[View EDA SQL Script](sql/02_exploratory_data_analysis.sql)
+[View EDA SQL Script](02_exploratory_data_analysis.sql)
 
 ## Key SQL Concepts
 
@@ -51,8 +51,8 @@ Explored the cleaned dataset to investigate:
 ## Project Files
 
 - [Original Dataset](layoffs.csv)
-- [Data Cleaning Script](sql%20data%20cleaning%20project%20%28world%20layoffs%29.sql)
-- [Exploratory Data Analysis Script](EDA%20%28world%20layoffs%29.sql)
+- [Data Cleaning Script](01_data_cleaning.sql)
+- [Exploratory Data Analysis Script](02_exploratory_data_analysis.sql)
 
 ## How to Run
 
